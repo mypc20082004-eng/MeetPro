@@ -1,0 +1,21 @@
+-- MeetPro Supabase PostgreSQL Schema
+-- Run migrations in order in your Supabase SQL Editor or via `supabase db push`:
+--   1. supabase/migrations/001_initial_schema.sql
+--   2. supabase/migrations/002_complete_platform_schema.sql
+--
+-- Tables & Views included:
+--   1. public.profiles (with personal_meeting_code)
+--   2. public.meetings & public.meetings_safe view (omitting passcode_hash)
+--   3. public.meeting_participants
+--   4. public.meeting_messages
+--   5. public.meeting_invitations
+--   6. public.meeting_recordings
+--   7. public.meeting_summaries
+--   8. public.breakout_rooms
+--   9. public.breakout_room_participants
+--  10. public.whiteboard_sessions
+--  11. public.polls
+--  12. public.poll_votes
+--  13. public.notifications
+--  + Private Supabase Storage buckets: meeting-recordings, meeting-files
+-- All tables enable Row Level Security (RLS), foreign keys, indexes, and Realtime.
